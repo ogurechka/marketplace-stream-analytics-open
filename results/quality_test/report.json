@@ -1,0 +1,127 @@
+{
+  "created_at": "2026-12-13T11:12:12.981720+00:00",
+  "test": "Data quality and deduplication",
+  "runs": [
+    {
+      "run_id": "QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50",
+      "input_messages": 19,
+      "accepted_events": 10,
+      "checks": {
+        "input_count": true,
+        "input_content": true,
+        "accepted_count": true,
+        "accepted_event_ids": true,
+        "revenue": true
+      },
+      "aggregates": [
+        {
+          "group_id": 277,
+          "group_kind": "sales",
+          "run_id": "QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50",
+          "load_profile": "LOW",
+          "seller_id": "TEST-SELLER",
+          "product_id": "",
+          "product_category": "",
+          "window_start": 1767571200,
+          "window_end": 1768176000,
+          "revenue_cents": 140000,
+          "units_sold": 10,
+          "event_count": 10,
+          "unique_orders": 10
+        },
+        {
+          "group_id": 279,
+          "group_kind": "product",
+          "run_id": "QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50",
+          "load_profile": "LOW",
+          "seller_id": "TEST-SELLER",
+          "product_id": "TEST-P001",
+          "product_category": "test",
+          "window_start": 1767571200,
+          "window_end": 1768176000,
+          "revenue_cents": 60000,
+          "units_sold": 6,
+          "event_count": 6,
+          "unique_orders": 6
+        },
+        {
+          "group_id": 280,
+          "group_kind": "product",
+          "run_id": "QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50",
+          "load_profile": "LOW",
+          "seller_id": "TEST-SELLER",
+          "product_id": "TEST-P002",
+          "product_category": "test",
+          "window_start": 1767571200,
+          "window_end": 1768176000,
+          "revenue_cents": 80000,
+          "units_sold": 4,
+          "event_count": 4,
+          "unique_orders": 4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "run_id": "QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310",
+      "input_messages": 19,
+      "accepted_events": 10,
+      "checks": {
+        "input_count": true,
+        "input_content": true,
+        "accepted_count": true,
+        "accepted_event_ids": true,
+        "revenue": true
+      },
+      "aggregates": [
+        {
+          "group_id": 276,
+          "group_kind": "sales",
+          "run_id": "QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310",
+          "load_profile": "LOW",
+          "seller_id": "TEST-SELLER",
+          "product_id": "",
+          "product_category": "",
+          "window_start": 1767571200,
+          "window_end": 1768176000,
+          "revenue_cents": 140000,
+          "units_sold": 10,
+          "event_count": 10,
+          "unique_orders": 10
+        },
+        {
+          "group_id": 278,
+          "group_kind": "product",
+          "run_id": "QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310",
+          "load_profile": "LOW",
+          "seller_id": "TEST-SELLER",
+          "product_id": "TEST-P002",
+          "product_category": "test",
+          "window_start": 1767571200,
+          "window_end": 1768176000,
+          "revenue_cents": 80000,
+          "units_sold": 4,
+          "event_count": 4,
+          "unique_orders": 4
+        },
+        {
+          "group_id": 281,
+          "group_kind": "product",
+          "run_id": "QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310",
+          "load_profile": "LOW",
+          "seller_id": "TEST-SELLER",
+          "product_id": "TEST-P001",
+          "product_category": "test",
+          "window_start": 1767571200,
+          "window_end": 1768176000,
+          "revenue_cents": 60000,
+          "units_sold": 6,
+          "event_count": 6,
+          "unique_orders": 6
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

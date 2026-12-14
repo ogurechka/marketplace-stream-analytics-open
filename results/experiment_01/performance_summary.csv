@@ -1,0 +1,4 @@
+load_profile,runs,target_rate,send_rate_mean,send_rate_std,throughput_mean,throughput_std,send_duration_s_mean,send_duration_s_std,duration_s_mean,duration_s_std,mean_latency_ms_mean,mean_latency_ms_std,p50_latency_ms_mean,p50_latency_ms_std,p95_latency_ms_mean,p95_latency_ms_std,max_latency_ms_mean,max_latency_ms_std,negative_latencies
+LOW,3,20,20.329,0.018,19.316,0.422,49.142,0.045,51.786,1.124,3696.385,366.172,3679.405,363.891,5773.079,416.703,5902.883,392.329,0
+MEDIUM,3,50,52.186,0.008,43.08,4.193,19.143,0.003,23.353,2.16,3629.678,317.166,3610.243,338.575,5670.737,355.754,6031.92,290.182,0
+HIGH,3,100,110.454,0.572,84.578,13.448,9.045,0.047,12.046,2.101,3553.548,242.565,3551.225,247.037,5690.41,310.604,5693.903,311.082,0

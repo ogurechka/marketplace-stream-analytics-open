@@ -1,0 +1,43 @@
+
+{
+    "kafka": {
+        "bootstrap_servers": "kafka-host:9092",
+        "topic": "demo_user_marketplace_generated",
+        "starting_offsets": "latest",
+        "fail_on_data_loss": true
+    },
+    "streaming": {
+        "trigger_interval": "5 seconds",
+        "deduplication_watermark": "1 hour",
+        "timezone": "UTC"
+    },
+    "experiment": {
+        "events_per_run": 1000,
+        "batch_size": 10,
+        "seed": 42,
+        "load_profiles": {
+            "LOW": 20,
+            "MEDIUM": 50,
+            "HIGH": 100
+        }
+    },
+    "analytics": {
+    "window_duration": "7 days",
+    "window_start_offset": "4 days",
+    "top_n_products": 3
+    },
+    "trend_detection": {
+    "growth_threshold": 0.20,
+    "decline_threshold": 0.20,
+    "spike_multiplier": 3,
+    "spike_min_units": 3
+    },
+    "storage": {
+    "checkpoint": "hdfs://hdfs-host:8020/tmp/demo_user_marketplace_stream_analytics/generated/checkpoint",
+    "events": "hdfs://hdfs-host:8020/tmp/demo_user_marketplace_stream_analytics/generated/events",
+    "report": "output/generated/report.json",
+    "progress": "logs/generated_progress",
+    "aggregate_state": "checkpoints/generated_state/aggregates.sqlite3"
+
+    }
+}

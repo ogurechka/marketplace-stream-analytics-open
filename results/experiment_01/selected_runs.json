@@ -1,0 +1,56 @@
+[
+  {
+    "run_id": "LOW-0f6eeaf4-3645-4b20-bf2d-1001fa837743",
+    "load_profile": "LOW",
+    "event_count": 1000,
+    "first_processed": 1797151811938
+  },
+  {
+    "run_id": "LOW-70d4255e-2da4-473e-bc31-2a3c6954292b",
+    "load_profile": "LOW",
+    "event_count": 1000,
+    "first_processed": 1797151886321
+  },
+  {
+    "run_id": "LOW-3ad355ee-64fe-4080-b4e5-3213722f78a5",
+    "load_profile": "LOW",
+    "event_count": 1000,
+    "first_processed": 1797151950687
+  },
+  {
+    "run_id": "MEDIUM-3ae413f0-9a41-47d6-842f-1adb29f8005e",
+    "load_profile": "MEDIUM",
+    "event_count": 1000,
+    "first_processed": 1797152310679
+  },
+  {
+    "run_id": "MEDIUM-cb50fb1c-1de4-4320-a01c-a9321e1ceef2",
+    "load_profile": "MEDIUM",
+    "event_count": 1000,
+    "first_processed": 1797152356099
+  },
+  {
+    "run_id": "MEDIUM-f3a93257-de74-4ddd-a054-328a7df59472",
+    "load_profile": "MEDIUM",
+    "event_count": 1000,
+    "first_processed": 1797152385440
+  },
+  {
+    "run_id": "HIGH-dc60da01-7007-48e8-911f-743f481d5c7a",
+    "load_profile": "HIGH",
+    "event_count": 1000,
+    "first_processed": 1797152460714
+  },
+  {
+    "run_id": "HIGH-6cd0a13e-2405-4c17-a2cc-337a5686cc47",
+    "load_profile": "HIGH",
+    "event_count": 1000,
+    "first_processed": 1797152480958
+  },
+  {
+    "run_id": "HIGH-68f0918c-8fcf-4f79-bd2a-54e8c800a7a3",
+    "load_profile": "HIGH",
+    "event_count": 1000,
+    "first_processed": 1797152510763
+  }
+]

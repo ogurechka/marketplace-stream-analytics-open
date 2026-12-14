@@ -1,0 +1,22 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Runtime state
+checkpoints/
+spark-tmp/
+logs/
+
+# Development backups
+backups/
+*.bak
+/frontend_*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+
+# Local credentials
+.env
+.env.*

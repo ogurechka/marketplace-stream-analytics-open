@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Разработка системы потокового анализа продаж интернет-магазина</title>
+        <link rel="stylesheet" href="/styles.css">
+        <script src="/app.js" defer></script>
+    </head>
+    <body>
+        <header class="header">
+            <div class="header-inner">
+                <span class="project-title">Разработка системы потокового анализа продаж интернет-магазина</span>
+                <div class="connection">
+                    <span id="connection-dot" class="connection-dot"></span>
+                    <span id="connection-status" role="status">Подключение</span>
+                </div>
+            </div>
+        </header>
+        <nav class="nav">
+            <div class="header-inner">
+                <a href="/" aria-current="page">Потоковая аналитика</a>
+                <a href="/history">Историческая аналитика</a>
+                <a href="/experiment">Вычислительный эксперимент</a>
+            </div>
+        </nav>
+        <main class="container">
+            <section class="page-heading">
+                <div>
+                    <h1>Обзор продаж</h1>
+                    <p class="description">Потоковая аналитика и динамика спроса на товары маркетплейса</p>
+                </div>
+                <div class="update-info">
+                    <span class="caption">Последнее обновление</span>
+                    <span id="updated-at">—</span>
+                </div>
+            </section>
+            <section class="experiment-controls">
+                <div class="tabs" aria-label="Режим нагрузки">
+                    <button class="tab active" data-profile="LOW" aria-pressed="true">LOW</button>
+                    <button class="tab" data-profile="MEDIUM" aria-pressed="false">MEDIUM</button>
+                    <button class="tab" data-profile="HIGH" aria-pressed="false">HIGH</button>
+                </div>
+                <div class="run-control">
+                    <label for="run-select">Прогон</label>
+                    <select id="run-select" disabled>
+                        <option>Нет данных</option>
+                    </select>
+                </div>
+            </section>
+            <div class="experiment-status">
+                <span id="run-status" class="status status-neutral">Ожидание данных</span>
+                <span id="target-rate" class="caption">Целевая интенсивность: —</span>
+            </div>
+            <section class="kpi-grid" aria-label="Показатели продаж">
+                <article class="kpi">
+                    <span class="kpi-label">Общая выручка</span>
+                    <strong id="total-revenue" class="kpi-value">—</strong>
+                    <span class="caption">Денежные единицы</span>
+                </article>
+                <article class="kpi">
+                    <span class="kpi-label">Уникальные заказы</span>
+                    <strong id="unique-orders" class="kpi-value">—</strong>
+                    <span class="caption">За весь прогон</span>
+                </article>
+                <article class="kpi">
+                    <span class="kpi-label">Проданные единицы</span>
+                    <strong id="units-sold" class="kpi-value">—</strong>
+                    <span class="caption">Количество товаров</span>
+                </article>
+                <article class="kpi">
+                    <span class="kpi-label">Обработано событий</span>
+                    <strong id="processed-events" class="kpi-value">—</strong>
+                    <span id="expected-events" class="caption">Контрольный объём: 1 000</span>
+                </article>
+            </section>
+            <section class="charts-grid">
+                <article class="chart-panel">
+                    <h2>Динамика спроса</h2>
+                    <p class="description">Проданные единицы по неделям</p>
+                    <div id="demand-chart" class="chart">
+                        <p class="empty-state">Ожидание данных</p>
+                    </div>
+                    <div id="demand-legend" class="chart-legend"></div>
+                </article>
+                <article class="chart-panel">
+                    <h2>Динамика выручки</h2>
+                    <p class="description">Недельные агрегаты продаж</p>
+                    <div id="revenue-chart" class="chart">
+                        <p class="empty-state">Ожидание данных</p>
+                    </div>
+                </article>
+            </section>
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Изменения спроса</h2>
+                    <span class="caption" id="trend-note">Анализ последовательных недель</span>
+                </div>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr><th>Товар</th><th>Неделя</th><th class="numeric">Продажи</th><th class="numeric">Изменение</th><th>Сигнал</th></tr>
+                        </thead>
+                        <tbody id="trends-body">
+                            <tr><td class="empty-state" colspan="5">Недостаточно данных</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="section">
+                <div class="section-heading">
+                    <h2>Популярные товары</h2>
+                    <select id="week-select" aria-label="Неделя продаж" disabled>
+                        <option>Нет данных</option>
+                    </select>
+                </div>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr><th>Место</th><th>Товар</th><th>Категория</th><th class="numeric">Продажи</th><th class="numeric">Заказы</th><th class="numeric">Выручка</th></tr>
+                        </thead>
+                        <tbody id="products-body">
+                            <tr><td class="empty-state" colspan="6">Ожидание данных</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="section">
+                <h2>Производительность системы</h2>
+                <p class="description">Метрики выбранного экспериментального прогона</p>
+                <div class="metrics-grid">
+                    <article class="kpi">
+                        <span class="kpi-label">Пропускная способность</span>
+                        <strong id="throughput" class="metric-value">—</strong>
+                        <span class="caption">событий/с</span>
+                    </article>
+                    <article class="kpi">
+                        <span class="kpi-label">Средняя задержка</span>
+                        <strong id="avg-latency" class="metric-value">—</strong>
+                        <span class="caption">мс</span>
+                    </article>
+                    <article class="kpi">
+                        <span class="kpi-label">Задержка P95</span>
+                        <strong id="p95-latency" class="metric-value">—</strong>
+                        <span class="caption">мс</span>
+                    </article>
+                    <article class="kpi">
+                        <span class="kpi-label">Продолжительность</span>
+                        <strong id="duration" class="metric-value">—</strong>
+                        <span class="caption">секунд</span>
+                    </article>
+                </div>
+                <div class="progress-section">
+                    <div class="progress-heading">
+                        <span>Полнота обработки</span>
+                        <strong id="completeness">— %</strong>
+                    </div>
+                    <progress id="progress-bar" max="100" value="0"></progress>
+                    <p id="quality-note" class="caption">Ожидание завершения прогона</p>
+                </div>
+            </section>
+            <section class="section">
+                <h2>Сравнение режимов нагрузки</h2>
+                <p class="description">Результаты последних завершённых прогонов</p>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr><th>Режим</th><th class="numeric">События</th><th class="numeric">Событий/с</th><th class="numeric">Средняя, мс</th><th class="numeric">P95, мс</th><th class="numeric">Полнота, %</th></tr>
+                        </thead>
+                        <tbody id="comparison-body">
+                            <tr><td class="empty-state" colspan="6">Эксперименты ещё не завершены</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <footer class="footer">
+                <span>Синельникова Галина 8.509М, Трек "Большие данные"</span>
+                <span>Apache NiFi / Kafka / Spark</span>
+            </footer>
+        </main>
+    </body>
+</html>

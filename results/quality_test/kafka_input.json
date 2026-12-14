@@ -1,0 +1,234 @@
+{
+  "QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310": [
+    {
+      "event_id": "QUALITY-EVT-1",
+      "partition": 0,
+      "offset": 12000,
+      "payload": "{\"event_id\":\"QUALITY-EVT-1\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-2",
+      "partition": 0,
+      "offset": 12001,
+      "payload": "{\"event_id\":\"QUALITY-EVT-2\",\"order_id\":\"QUALITY-ORD-2\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-3",
+      "partition": 0,
+      "offset": 12002,
+      "payload": "{\"event_id\":\"QUALITY-EVT-3\",\"order_id\":\"QUALITY-ORD-3\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-4",
+      "partition": 0,
+      "offset": 12003,
+      "payload": "{\"event_id\":\"QUALITY-EVT-4\",\"order_id\":\"QUALITY-ORD-4\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-5",
+      "partition": 0,
+      "offset": 12004,
+      "payload": "{\"event_id\":\"QUALITY-EVT-5\",\"order_id\":\"QUALITY-ORD-5\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-6",
+      "partition": 0,
+      "offset": 12005,
+      "payload": "{\"event_id\":\"QUALITY-EVT-6\",\"order_id\":\"QUALITY-ORD-6\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-7",
+      "partition": 0,
+      "offset": 12006,
+      "payload": "{\"event_id\":\"QUALITY-EVT-7\",\"order_id\":\"QUALITY-ORD-7\",\"product_id\":\"TEST-P002\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":200.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-8",
+      "partition": 0,
+      "offset": 12007,
+      "payload": "{\"event_id\":\"QUALITY-EVT-8\",\"order_id\":\"QUALITY-ORD-8\",\"product_id\":\"TEST-P002\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":200.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-9",
+      "partition": 0,
+      "offset": 12008,
+      "payload": "{\"event_id\":\"QUALITY-EVT-9\",\"order_id\":\"QUALITY-ORD-9\",\"product_id\":\"TEST-P002\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":200.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-10",
+      "partition": 0,
+      "offset": 12009,
+      "payload": "{\"event_id\":\"QUALITY-EVT-10\",\"order_id\":\"QUALITY-ORD-10\",\"product_id\":\"TEST-P002\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":200.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-1",
+      "partition": 0,
+      "offset": 12010,
+      "payload": "{\"event_id\":\"INVALID-EVT-1\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":-100,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-2",
+      "partition": 0,
+      "offset": 12011,
+      "payload": "{\"event_id\":\"INVALID-EVT-2\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":0,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-3",
+      "partition": 0,
+      "offset": 12012,
+      "payload": "{\"event_id\":\"INVALID-EVT-3\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":-1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-4",
+      "partition": 0,
+      "offset": 12013,
+      "payload": "{\"event_id\":\"INVALID-EVT-4\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":0,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-5",
+      "partition": 0,
+      "offset": 12014,
+      "payload": "{\"event_id\":\"INVALID-EVT-5\",\"order_id\":null,\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-6",
+      "partition": 0,
+      "offset": 12015,
+      "payload": "{\"event_id\":\"INVALID-EVT-6\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"invalid-date\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "MALFORMED_JSON",
+      "partition": 0,
+      "offset": 12016,
+      "payload": "{\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"broken\":"
+    },
+    {
+      "event_id": "QUALITY-EVT-1",
+      "partition": 0,
+      "offset": 12017,
+      "payload": "{\"event_id\":\"QUALITY-EVT-1\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-2",
+      "partition": 0,
+      "offset": 12018,
+      "payload": "{\"event_id\":\"QUALITY-EVT-2\",\"order_id\":\"QUALITY-ORD-2\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:45.673625813Z\",\"run_id\":\"QUALITY-89fcdafe-d2a0-4302-81be-c6d7c5868310\",\"load_profile\":\"LOW\"}"
+    }
+  ],
+  "QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50": [
+    {
+      "event_id": "QUALITY-EVT-1",
+      "partition": 0,
+      "offset": 12019,
+      "payload": "{\"event_id\":\"QUALITY-EVT-1\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-2",
+      "partition": 0,
+      "offset": 12020,
+      "payload": "{\"event_id\":\"QUALITY-EVT-2\",\"order_id\":\"QUALITY-ORD-2\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-3",
+      "partition": 0,
+      "offset": 12021,
+      "payload": "{\"event_id\":\"QUALITY-EVT-3\",\"order_id\":\"QUALITY-ORD-3\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-4",
+      "partition": 0,
+      "offset": 12022,
+      "payload": "{\"event_id\":\"QUALITY-EVT-4\",\"order_id\":\"QUALITY-ORD-4\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-5",
+      "partition": 0,
+      "offset": 12023,
+      "payload": "{\"event_id\":\"QUALITY-EVT-5\",\"order_id\":\"QUALITY-ORD-5\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-6",
+      "partition": 0,
+      "offset": 12024,
+      "payload": "{\"event_id\":\"QUALITY-EVT-6\",\"order_id\":\"QUALITY-ORD-6\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-7",
+      "partition": 0,
+      "offset": 12025,
+      "payload": "{\"event_id\":\"QUALITY-EVT-7\",\"order_id\":\"QUALITY-ORD-7\",\"product_id\":\"TEST-P002\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":200.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-8",
+      "partition": 0,
+      "offset": 12026,
+      "payload": "{\"event_id\":\"QUALITY-EVT-8\",\"order_id\":\"QUALITY-ORD-8\",\"product_id\":\"TEST-P002\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":200.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-9",
+      "partition": 0,
+      "offset": 12027,
+      "payload": "{\"event_id\":\"QUALITY-EVT-9\",\"order_id\":\"QUALITY-ORD-9\",\"product_id\":\"TEST-P002\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":200.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-10",
+      "partition": 0,
+      "offset": 12028,
+      "payload": "{\"event_id\":\"QUALITY-EVT-10\",\"order_id\":\"QUALITY-ORD-10\",\"product_id\":\"TEST-P002\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":200.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-1",
+      "partition": 0,
+      "offset": 12029,
+      "payload": "{\"event_id\":\"INVALID-EVT-1\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":-100,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-2",
+      "partition": 0,
+      "offset": 12030,
+      "payload": "{\"event_id\":\"INVALID-EVT-2\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":0,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-3",
+      "partition": 0,
+      "offset": 12031,
+      "payload": "{\"event_id\":\"INVALID-EVT-3\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":-1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-4",
+      "partition": 0,
+      "offset": 12032,
+      "payload": "{\"event_id\":\"INVALID-EVT-4\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":0,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-5",
+      "partition": 0,
+      "offset": 12033,
+      "payload": "{\"event_id\":\"INVALID-EVT-5\",\"order_id\":null,\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "INVALID-EVT-6",
+      "partition": 0,
+      "offset": 12034,
+      "payload": "{\"event_id\":\"INVALID-EVT-6\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"invalid-date\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "MALFORMED_JSON",
+      "partition": 0,
+      "offset": 12035,
+      "payload": "{\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"broken\":"
+    },
+    {
+      "event_id": "QUALITY-EVT-1",
+      "partition": 0,
+      "offset": 12036,
+      "payload": "{\"event_id\":\"QUALITY-EVT-1\",\"order_id\":\"QUALITY-ORD-1\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    },
+    {
+      "event_id": "QUALITY-EVT-2",
+      "partition": 0,
+      "offset": 12037,
+      "payload": "{\"event_id\":\"QUALITY-EVT-2\",\"order_id\":\"QUALITY-ORD-2\",\"product_id\":\"TEST-P001\",\"seller_id\":\"TEST-SELLER\",\"product_category\":\"test\",\"quantity\":1,\"price\":100.00,\"event_time\":\"2026-01-05T12:00:00Z\",\"sent_at\":\"2026-12-13T11:04:46.516624246Z\",\"run_id\":\"QUALITY-2466217c-87ec-48f4-aebe-cb9b094e7e50\",\"load_profile\":\"LOW\"}"
+    }
+  ]
+}
